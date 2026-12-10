@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>برادران پوپلزی غور | ساختمانی و سرکسازی</title>
-<meta name="description" content="شرکت ساختمانی و سرکسازی برادران پوپلزی غور — ساختمانسازی، سرکسازی، نظارت و محاسبه سازه در غور، افغانستان.">
+<title>برادران پوپلزی غوری | ساختمانی و سرکسازی — غور</title>
+<meta name="description" content="شرکت ساختمانی و سرکسازی برادران پوپلزی غوری لمیتد — مجوز D-03-869 وزارت صنعت و تجارت. ساختمانسازی، سرکسازی، نظارت و محاسبه سازه در غور، افغانستان.">
+<meta name="keywords" content="شرکت ساختمانی غور, سرکسازی غور, پوپلزی غوری, Popal Zai Ghori, Construction Ghor, Road Building Afghanistan">
 <style>
   *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,'Vazirmatn',sans-serif}
   :root{
@@ -18,21 +19,27 @@
   section{padding:90px 6%}
 
   /* ============ HEADER ============ */
-  header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;transition:.4s;background:transparent}
-  header.scrolled{background:var(--navy);padding:12px 6%;box-shadow:0 4px 24px rgba(0,0,0,.18)}
-  .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.15rem;color:#fff}
-  .logo-mark{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--gold2));display:flex;align-items:center;justify-content:center;color:var(--navy);font-weight:900;font-size:1.2rem;box-shadow:0 6px 18px rgba(232,163,61,.4)}
-  .logo-text small{display:block;font-size:.68rem;font-weight:500;color:var(--gold);letter-spacing:1px}
-  nav{display:flex;gap:6px;align-items:center}
-  nav a{color:rgba(255,255,255,.85);padding:8px 14px;border-radius:8px;font-size:.92rem;font-weight:500;transition:.25s;position:relative}
+  header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:14px 6%;display:flex;justify-content:space-between;align-items:center;transition:.4s;background:transparent}
+  header.scrolled{background:var(--navy);padding:10px 6%;box-shadow:0 4px 24px rgba(0,0,0,.18)}
+  .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.05rem;color:#fff}
+  .logo-mark{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold2));display:flex;align-items:center;justify-content:center;color:var(--navy);font-weight:900;font-size:1rem;box-shadow:0 6px 18px rgba(232,163,61,.4);border:2px solid #fff}
+  .logo-text small{display:block;font-size:.65rem;font-weight:500;color:var(--gold);letter-spacing:.5px}
+  nav{display:flex;gap:4px;align-items:center}
+  nav a{color:rgba(255,255,255,.85);padding:7px 12px;border-radius:8px;font-size:.88rem;font-weight:500;transition:.25s}
   nav a:hover{color:var(--gold);background:rgba(255,255,255,.08)}
   .lang{display:flex;gap:4px;margin-right:8px}
-  .lang button{background:transparent;border:1.5px solid rgba(255,255,255,.3);color:#fff;padding:6px 12px;border-radius:20px;cursor:pointer;font-size:.8rem;font-weight:600;transition:.25s}
+  .lang button{background:transparent;border:1.5px solid rgba(255,255,255,.3);color:#fff;padding:5px 11px;border-radius:20px;cursor:pointer;font-size:.78rem;font-weight:600;transition:.25s}
   .lang button:hover{border-color:var(--gold);color:var(--gold)}
   .lang button.active{background:var(--gold);border-color:var(--gold);color:var(--navy)}
-  .cta-head{background:var(--gold);color:var(--navy);padding:10px 22px;border-radius:8px;font-weight:700;font-size:.88rem;transition:.25s;border:none;cursor:pointer}
+  .cta-head{background:var(--gold);color:var(--navy);padding:9px 20px;border-radius:8px;font-weight:700;font-size:.85rem;transition:.25s;border:none;cursor:pointer}
   .cta-head:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,163,61,.4)}
   .burger{display:none;background:none;border:none;color:#fff;font-size:1.6rem;cursor:pointer}
+
+  /* ============ LICENSE BAR ============ */
+  .license-bar{position:fixed;top:0;left:0;right:0;z-index:1001;background:var(--gold);color:var(--navy);text-align:center;padding:5px 6%;font-size:.78rem;font-weight:700;transition:.4s}
+  header{top:30px}
+  header.scrolled{top:0}
+  body{padding-top:30px}
 
   /* ============ HERO SLIDER ============ */
   .hero{position:relative;height:100vh;min-height:640px;overflow:hidden}
@@ -46,11 +53,11 @@
   .bg4{background:radial-gradient(circle at 80% 60%,rgba(232,163,61,.3),transparent 50%),linear-gradient(135deg,#081c2e,#0f2a44 60%,#1a4a73)}
   .slide-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,20,32,.85) 0%,rgba(8,20,32,.4) 55%,rgba(8,20,32,.7) 100%)}
   .hero-content{position:relative;z-index:5;height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 8%;max-width:880px;color:#fff}
-  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(232,163,61,.15);border:1px solid rgba(232,163,61,.5);padding:8px 18px;border-radius:30px;color:var(--gold);font-size:.82rem;font-weight:700;margin-bottom:24px;letter-spacing:.5px;width:fit-content;animation:fadeUp .8s .1s both}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(232,163,61,.15);border:1px solid rgba(232,163,61,.5);padding:8px 18px;border-radius:30px;color:var(--gold);font-size:.8rem;font-weight:700;margin-bottom:24px;letter-spacing:.3px;width:fit-content;animation:fadeUp .8s .1s both}
   .hero-badge::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--gold);animation:blink 1.6s infinite}
   @keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
   .hero-content h1{font-size:clamp(1.8rem,4vw,3.2rem);font-weight:900;line-height:1.35;margin-bottom:20px;animation:fadeUp .8s .25s both}
-  .hero-content h1 em{color:var(--gold);font-style:normal;position:relative}
+  .hero-content h1 em{color:var(--gold);font-style:normal}
   .hero-content p{font-size:1.08rem;color:#d4e2ee;margin-bottom:32px;max-width:620px;animation:fadeUp .8s .4s both}
   .hero-btns{display:flex;gap:14px;flex-wrap:wrap;animation:fadeUp .8s .55s both}
   @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
@@ -87,12 +94,14 @@
 
   /* ============ ABOUT ============ */
   .about{background:var(--white);display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
-  .about-img{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,var(--navy),var(--navy2));box-shadow:var(--shadow-lg)}
-  .about-img::after{content:'🏗️';position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem;opacity:.4}
+  .about-img{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,var(--navy),var(--navy2));box-shadow:var(--shadow-lg);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:6rem}
   .about-img-badge{position:absolute;bottom:20px;right:20px;background:var(--gold);color:var(--navy);padding:16px 22px;border-radius:14px;font-weight:800;text-align:center;box-shadow:0 10px 30px rgba(232,163,61,.4)}
   .about-img-badge span{display:block;font-size:1.8rem;line-height:1}
   .about-img-badge small{font-size:.72rem;font-weight:600;opacity:.85}
-  .about-team{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+  .license-box{background:var(--soft);border-radius:14px;padding:18px;margin:20px 0;border-right:4px solid var(--gold)}
+  .license-box h4{color:var(--navy);font-size:.95rem;margin-bottom:6px}
+  .license-box p{color:var(--gray);font-size:.85rem}
+  .about-team{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
   .team-card{background:var(--soft);border-radius:14px;padding:20px;text-align:center;border:2px solid transparent;transition:.3s}
   .team-card:hover{border-color:var(--gold);transform:translateY(-4px)}
   .team-card .avatar{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--navy2));color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:900;margin:0 auto 12px}
@@ -134,24 +143,33 @@
   .proj-status.prog{background:var(--gold);color:var(--navy)}
   .proj-body{padding:24px}
   .proj-cat{color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;display:block}
-  .proj-body h3{color:var(--navy);font-size:1.1rem;margin-bottom:8px;font-weight:800}
-  .proj-loc{color:var(--gray);font-size:.88rem;display:flex;align-items:center;gap:6px}
+  .proj-body h3{color:var(--navy);font-size:1.05rem;margin-bottom:8px;font-weight:800}
+  .proj-loc{color:var(--gray);font-size:.85rem;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .proj-owner{font-size:.75rem;background:var(--soft);padding:2px 8px;border-radius:10px;color:var(--navy)}
 
   /* ============ STEPS ============ */
   .steps{background:var(--navy);color:#fff}
   .steps .sec-head h2{color:#fff}
   .steps .sec-head p{color:#a8c0d4}
   .steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;position:relative}
-  .step{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:30px 24px;transition:.3s;position:relative}
+  .step{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:30px 24px;transition:.3s}
   .step:hover{background:rgba(232,163,61,.1);border-color:var(--gold);transform:translateY(-6px)}
   .step-num{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.3rem;margin-bottom:18px;box-shadow:0 8px 20px rgba(232,163,61,.35)}
   .step h3{color:#fff;font-size:1.05rem;margin-bottom:8px;font-weight:800}
   .step p{color:#a8c0d4;font-size:.88rem}
 
+  /* ============ EQUIPMENT ============ */
+  .equipment{background:var(--white)}
+  .equip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+  .equip{background:var(--soft);border-radius:14px;padding:24px 20px;text-align:center;transition:.3s;border:2px solid transparent}
+  .equip:hover{border-color:var(--gold);transform:translateY(-4px);background:var(--white);box-shadow:var(--shadow)}
+  .equip-ico{font-size:2.2rem;margin-bottom:10px;display:block}
+  .equip h4{color:var(--navy);font-size:.92rem;font-weight:800}
+
   /* ============ WHY / FEATURES ============ */
-  .features{background:var(--white)}
+  .features{background:var(--soft)}
   .feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
-  .feat{background:var(--soft);border-radius:18px;padding:32px 26px;text-align:center;transition:.35s}
+  .feat{background:var(--white);border-radius:18px;padding:32px 26px;text-align:center;transition:.35s}
   .feat:hover{background:var(--navy);transform:translateY(-6px)}
   .feat-ico{font-size:2.4rem;margin-bottom:14px;display:block}
   .feat h3{color:var(--navy);font-size:1.05rem;margin-bottom:8px;font-weight:800;transition:.3s}
@@ -167,24 +185,24 @@
   .cta .btn:hover{background:var(--dark)}
 
   /* ============ CONTACT ============ */
-  .contact{background:var(--soft)}
+  .contact{background:var(--white)}
   .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
-  .contact-info p{display:flex;align-items:center;gap:14px;margin-bottom:22px;font-size:1rem;color:var(--navy)}
-  .contact-info .ci{width:50px;height:50px;border-radius:14px;background:var(--white);display:flex;align-items:center;justify-content:center;font-size:1.4rem;box-shadow:var(--shadow);flex-shrink:0}
+  .contact-info p{display:flex;align-items:center;gap:14px;margin-bottom:18px;font-size:.95rem;color:var(--navy)}
+  .contact-info .ci{width:50px;height:50px;border-radius:14px;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:1.3rem;box-shadow:var(--shadow);flex-shrink:0}
   .contact-info a{color:var(--gold);font-weight:800}
-  .form{background:var(--white);padding:36px;border-radius:20px;box-shadow:var(--shadow)}
-  .form input,.form textarea{width:100%;padding:14px 16px;border-radius:10px;border:2px solid var(--soft);margin-bottom:14px;font-family:inherit;font-size:.95rem;transition:.25s;background:var(--soft)}
-  .form input:focus,.form textarea:focus{outline:none;border-color:var(--gold);background:var(--white)}
+  .form{background:var(--soft);padding:36px;border-radius:20px}
+  .form input,.form textarea{width:100%;padding:14px 16px;border-radius:10px;border:2px solid #dde5ed;margin-bottom:14px;font-family:inherit;font-size:.95rem;transition:.25s;background:var(--white)}
+  .form input:focus,.form textarea:focus{outline:none;border-color:var(--gold)}
   .form textarea{min-height:120px;resize:vertical}
   .form button{width:100%;justify-content:center}
 
   /* ============ FOOTER ============ */
   footer{background:var(--dark);color:#8aa6bd;padding:60px 6% 26px}
-  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;max-width:1200px;margin:0 auto 40px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;max-width:1200px;margin:0 auto 40px}
   .foot-brand .logo{margin-bottom:16px}
-  .foot-brand p{font-size:.9rem;line-height:1.9}
-  .foot h4{color:var(--gold);font-size:1rem;margin-bottom:16px;font-weight:800}
-  .foot a{display:block;color:#8aa6bd;font-size:.9rem;margin-bottom:10px;transition:.25s}
+  .foot-brand p{font-size:.88rem;line-height:1.9}
+  .foot h4{color:var(--gold);font-size:.95rem;margin-bottom:16px;font-weight:800}
+  .foot a{display:block;color:#8aa6bd;font-size:.88rem;margin-bottom:10px;transition:.25s}
   .foot a:hover{color:var(--gold);padding-right:6px}
   .foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;text-align:center;font-size:.85rem}
   .design-credit{color:var(--gold);font-weight:700;margin-top:8px;display:inline-block;font-size:.82rem}
@@ -201,7 +219,7 @@
   /* ============ RESPONSIVE ============ */
   @media(max-width:900px){
     .about,.contact-wrap{grid-template-columns:1fr;gap:36px}
-    .foot-grid{grid-template-columns:1fr;gap:30px}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
     nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;padding:20px;gap:4px}
     nav.open{display:flex}
     .burger{display:block}
@@ -211,28 +229,33 @@
     .hero{height:90vh}
     .scroll-hint{display:none}
     .about-team{grid-template-columns:1fr 1fr}
+    header{padding:10px 4%}
   }
   @media(max-width:500px){
     .hero-arrows{width:44px;height:44px}
     .arr-next{right:12px}.arr-prev{left:12px}
     .hero-counter{display:none}
     .about-team{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
   }
 </style>
 </head>
 <body>
 
+<!-- ===== LICENSE BAR ===== -->
+<div class="license-bar" data-i18n="license_bar">✅ شرکت رسمی ثبتشده — جواز شماره D-03-869 وزارت صنعت و تجارت افغانستان</div>
+
 <!-- ===== HEADER ===== -->
 <header id="header">
   <div class="logo">
     <div class="logo-mark">پ‌ب</div>
-    <div class="logo-text"><span data-i18n="brand">برادران پوپلزی غور</span><small data-i18n="brand_sub">ساختمانی و سرکسازی</small></div>
+    <div class="logo-text"><span data-i18n="brand">برادران پوپلزی غوری</span><small data-i18n="brand_sub">ساختمانی و سرکسازی لمیتد</small></div>
   </div>
   <nav id="nav">
     <a href="#about" data-i18n="nav_about">درباره ما</a>
     <a href="#services" data-i18n="nav_services">خدمات</a>
-    <a href="#projects" data-i18n="nav_projects">پروژه‌ها</a>
-    <a href="#steps" data-i18n="nav_steps">مراحل کار</a>
+    <a href="#projects" data-i18n="nav_projects">پروژهها</a>
+    <a href="#equipment" data-i18n="nav_equip">تجهیزات</a>
     <a href="#contact" data-i18n="nav_contact">تماس</a>
   </nav>
   <div style="display:flex;align-items:center;gap:10px">
@@ -248,56 +271,52 @@
 
 <!-- ===== HERO SLIDER ===== -->
 <div class="hero" id="hero">
-  <!-- اسلاید ۱ -->
   <div class="slide active">
     <div class="slide-bg bg1"></div>
     <div class="slide-overlay"></div>
     <div class="hero-content">
-      <span class="hero-badge" data-i18n="s1_badge">از سال ۱۳۹۶ در خدمت مردم غور</span>
-      <h1 data-i18n="s1_h">ساختن آینده‌ای <em>مطمئن</em> در غور</h1>
-      <p data-i18n="s1_p">شرکت ساختمانی و سرکسازی برادران پوپلزی غور — اجرای پروژه‌های رهایشی، تجارتی و سرکسازی با کیفیت تضمین‌شده.</p>
+      <span class="hero-badge" data-i18n="s1_badge">از سال ۱۳۹۰ در خدمت مردم غور</span>
+      <h1 data-i18n="s1_h">ساختن آیندهای <em>مطمئن</em> در غور</h1>
+      <p data-i18n="s1_p">شرکت ساختمانی و سرکسازی برادران پوپلزی غوری لمیتد — مجوز رسمی D-03-869. اجرای پروژههای رهایشی، تجارتی و سرکسازی با کیفیت تضمینشده.</p>
       <div class="hero-btns">
         <a href="#contact" class="btn" data-i18n="s1_b1">درخواست برآورد رایگان</a>
-        <a href="#projects" class="btn ghost" data-i18n="s1_b2">مشاهده پروژه‌ها</a>
+        <a href="#projects" class="btn ghost" data-i18n="s1_b2">مشاهده پروژهها</a>
       </div>
     </div>
   </div>
-  <!-- اسلاید ۲ -->
   <div class="slide">
     <div class="slide-bg bg2"></div>
     <div class="slide-overlay"></div>
     <div class="hero-content">
-      <span class="hero-badge" data-i18n="s2_badge">خدمات ساختمانی</span>
-      <h1 data-i18n="s2_h">اعمار <em>ساختمان‌های رهایشی و تجارتی</em> با کیفیت</h1>
-      <p data-i18n="s2_p">از فونداسیون تا نازک‌کاری — با کنترل کیفیت در هر مرحله و نظارت مستقیم انجنیران مجرب.</p>
+      <span class="hero-badge" data-i18n="s2_badge">۱۲ پروژه موفق با نهادهای دولتی</span>
+      <h1 data-i18n="s2_h">اعمار <em>ساختمانهای اداری و رهایشی</em> با کیفیت</h1>
+      <p data-i18n="s2_p">همکاری با وزارت فواید عامه، وزارت شهرسازی، وزارت داخله، شاروالی و سایر ادارات — با کنترل کیفیت در هر مرحله.</p>
       <div class="hero-btns">
-        <a href="#services" class="btn" data-i18n="s2_b1">خدمات ساختمانی</a>
+        <a href="#projects" class="btn" data-i18n="s2_b1">پروژههای ما</a>
         <a href="#contact" class="btn ghost" data-i18n="s2_b2">مشوره رایگان</a>
       </div>
     </div>
   </div>
-  <!-- اسلاید ۳ -->
   <div class="slide">
     <div class="slide-bg bg3"></div>
     <div class="slide-overlay"></div>
     <div class="hero-content">
-      <span class="hero-badge" data-i18n="s3_badge">سرکسازی و پلسازی</span>
-      <h1 data-i18n="s3_h">اجرای <em>سرک و پل</em> مطابق معیار مهندسی</h1>
-      <p data-i18n="s3_p">خاکبرداری، زیرسازی، کانالیزاسیون و آسفالت با تجهیزات مدرن — برای اتصال روستاها و ولسوالی‌ها.</p>
+      <span class="hero-badge" data-i18n="s3_badge">سرکسازی و زیربنایی</span>
+      <h1 data-i18n="s3_h">اجرای <em>سرک و پل</em> با ماشینآلات مدرن</h1>
+      <p data-i18n="s3_p">۱۷ کیلومتر سرک دره بیدان، ۱۰ کیلومتر لعل و سرجنکل — با تجهیزات کامل خاکبرداری، تسطیح و آسفالت.</p>
       <div class="hero-btns">
-        <a href="#services" class="btn" data-i18n="s3_b1">خدمات سرکسازی</a>
-        <a href="#projects" class="btn ghost" data-i18n="s3_b2">پروژه‌های سرک</a>
+        <a href="#equipment" class="btn" data-i18n="s3_b1">تجهیزات ما</a>
+        <a href="#projects" class="btn ghost" data-i18n="s3_b2">پروژههای سرک</a>
       </div>
     </div>
   </div>
-  <!-- اسلاید ۴ -->
   <div class="slide">
     <div class="slide-bg bg4"></div>
     <div class="slide-overlay"></div>
     <div class="hero-content">
-      <span class="hero-badge" data-i18n="s4_badge">مدیریت و تیم</span>
+      <span class="hero-badge" data-i18n="s4_badge">مدیریت و تیم مسلکی</span>
       <h1 data-i18n="s4_h">رهبری با تجربه، تیمی <em>متعهد</em></h1>
-      <p data-i18n="s4_p">تحت مدیریت نیک محمد فقیرزاده و معاونت علی محمد فقیرزاده — با انجنیران متخصص و کارمندان مجرب.</p>
+      <p data-i18n="s4_p">تحت مدیریت الحاج نیک محمد فقیرزاده و معاونت الحاج علی محمد فقیرزاده — با ۶ انجنیر متخصص در بخشهای مالی، پروژه و کنترل کیفیت.</p>
       <div class="hero-btns">
         <a href="#about" class="btn" data-i18n="s4_b1">درباره ما</a>
         <a href="#contact" class="btn ghost" data-i18n="s4_b2">تماس با ما</a>
@@ -319,32 +338,37 @@
 
 <!-- ===== STATS ===== -->
 <div class="stats reveal">
-  <div><span class="stat-num" data-count="25">۰</span><div class="stat-label" data-i18n="st1">پروژه تکمیل‌شده</div></div>
-  <div><span class="stat-num" data-count="8">۰</span><div class="stat-label" data-i18n="st2">سال تجربه</div></div>
+  <div><span class="stat-num" data-count="12">۰</span><div class="stat-label" data-i18n="st1">پروژه تکمیلشده</div></div>
+  <div><span class="stat-num" data-count="15">۰</span><div class="stat-label" data-i18n="st2">سال تجربه</div></div>
   <div><span class="stat-num" data-count="30">۰</span><div class="stat-label" data-i18n="st3">کارمند و انجنیر</div></div>
-  <div><span class="stat-num" data-count="98" data-suffix="%">۰</span><div class="stat-label" data-i18n="st4">رضایت کارفرما</div></div>
+  <div><span class="stat-num" data-count="11">۰</span><div class="stat-label" data-i18n="st4">ماشینآلات سنگین</div></div>
 </div>
 
 <!-- ===== ABOUT ===== -->
 <section class="about reveal" id="about">
   <div class="about-img">
-    <div class="about-img-badge"><span data-i18n="about_years">+۸</span><small data-i18n="about_years_l">سال تجربه</small></div>
+    🏛️
+    <div class="about-img-badge"><span data-i18n="about_years">+۱۵</span><small data-i18n="about_years_l">سال تجربه</small></div>
   </div>
   <div>
     <span class="sec-tag" data-i18n="about_tag">درباره ما</span>
     <h2 data-i18n="about_h">شرکتی که به کیفیت و اعتماد متعهد است</h2>
-    <p style="color:var(--gray);margin-bottom:18px" data-i18n="about_p1">شرکت ساختمانی و سرکسازی برادران پوپلزی غور با مدیریت نیک محمد فقیرزاده و معاونت علی محمد فقیرزاده، در زمینه ساختمان‌سازی، سرک‌سازی، نظارت و محاسبه سازه در ولایت غور فعالیت می‌کند.</p>
-    <p style="color:var(--gray)" data-i18n="about_p2">ما با تیم انجنیران مجرب، تجهیزات مدرن و تعهد به زمان‌بندی، پروژه‌ها را با کیفیت و شفافیت کامل تحویل می‌دهیم.</p>
+    <p style="color:var(--gray);margin-bottom:14px" data-i18n="about_p1">شرکت ساختمانی و سرکسازی برادران پوپلزی غوری لمیتد در سال ۱۳۹۰ تأسیس شده و در زمینه ساختمانسازی، سرکسازی، اعمار تأسیسات، ساخت و تحکیم سازههای زیربنایی و اجرای پروژههای عمرانی فعالیت میکند.</p>
+    <p style="color:var(--gray)" data-i18n="about_p2">این شرکت با تکیه بر مدیریت، کادر مسلکی و ماشینآلات ساختمانی، ظرفیت اجرای پروژههای مختلف را در شرایط و محیطهای متفاوت دارا میباشد. تجربه کاری شامل همکاری با وزارت فواید عامه، وزارت شهرسازی، وزارت داخله و شاروالی غور است.</p>
+    <div class="license-box">
+      <h4 data-i18n="lic_h">📜 جواز رسمی ثبت شرکت</h4>
+      <p data-i18n="lic_p">شماره جواز: D-03-869 | شماره ثبت: 37570 | TIN: 1026562205 — صادر شده توسط وزارت صنعت و تجارت افغانستان</p>
+    </div>
     <div class="about-team">
       <div class="team-card">
         <div class="avatar">ن‌م</div>
-        <h4 data-i18n="t1_name">نیک محمد فقیرزاده</h4>
+        <h4 data-i18n="t1_name">الحاج نیک محمد فقیرزاده</h4>
         <small data-i18n="t1_role">رییس شرکت</small>
       </div>
       <div class="team-card">
         <div class="avatar">ع‌م</div>
-        <h4 data-i18n="t2_name">علی محمد فقیرزاده</h4>
-        <small data-i18n="t2_role">معاون</small>
+        <h4 data-i18n="t2_name">الحاج علی محمد فقیرزاده</h4>
+        <small data-i18n="t2_role">معاون شرکت</small>
       </div>
     </div>
   </div>
@@ -358,34 +382,80 @@
     <p data-i18n="serv_p">خدمات کامل از طراحی تا تحویل — با کیفیت و تعهد</p>
   </div>
   <div class="serv-grid">
-    <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M15 9h.01M9 13h.01M15 13h.01M9 17h.01M15 17h.01"/></svg></div><h3 data-i18n="sv1">ساختمان‌سازی</h3><p data-i18n="sv1p">اعمار ساختمان‌های رهایشی و تجارتی با کنترل کیفیت</p></div>
-    <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M4 19l6-14 4 10 4-6 2 4M2 22h20"/></svg></div><h3 data-i18n="sv2">سرک‌سازی و پل‌سازی</h3><p data-i18n="sv2p">اعمار سرک و پل مطابق معیارهای مهندسی</p></div>
+    <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M15 9h.01M9 13h.01M15 13h.01M9 17h.01M15 17h.01"/></svg></div><h3 data-i18n="sv1">ساختمانسازی</h3><p data-i18n="sv1p">اعمار ساختمانهای رهایشی، تجارتی و اداری</p></div>
+    <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M4 19l6-14 4 10 4-6 2 4M2 22h20"/></svg></div><h3 data-i18n="sv2">سرکسازی و پلسازی</h3><p data-i18n="sv2p">خاکبرداری، تسطیح، تراکم و آسفالت</p></div>
     <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div><h3 data-i18n="sv3">نظارت پروژه</h3><p data-i18n="sv3p">کنترل کیفیت و پیشرفت کار در هر مرحله</p></div>
-    <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M2 3h20v14H2zM8 21h8M12 17v4"/></svg></div><h3 data-i18n="sv4">محاسبه سازه</h3><p data-i18n="sv4p">دیزاین مقاوم در برابر زلزله با نرم‌افزارهای مدرن</p></div>
-    <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><h3 data-i18n="sv5">برآورد و متره</h3><p data-i18n="sv5p">محاسبه دقیق هزینه و متریال بدون هزینه پنهان</p></div>
-    <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div><h3 data-i18n="sv6">ترمیم و بازسازی</h3><p data-i18n="sv6p">ترمیم و بازسازی ساختمان‌های موجود</p></div>
+    <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M2 3h20v14H2zM8 21h8M12 17v4"/></svg></div><h3 data-i18n="sv4">سازه و استرکچر</h3><p data-i18n="sv4p">اجرای سازههای زیربنایی و تحکیمات</p></div>
+    <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div><h3 data-i18n="sv5">کانال و آبرسانی</h3><p data-i18n="sv5p">اعمار و پاککاری کانالهای آبرسانی</p></div>
+    <div class="serv"><div class="serv-ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div><h3 data-i18n="sv6">تأسیسات و برق</h3><p data-i18n="sv6p">سیستمهای برق و آبرسانی ساختمانها</p></div>
   </div>
 </section>
 
 <!-- ===== PROJECTS ===== -->
 <section class="projects reveal" id="projects">
   <div class="sec-head center">
-    <span class="sec-tag" data-i18n="proj_tag">پروژه‌ها</span>
-    <h2 data-i18n="proj_h">نگاهی به کارهای ما</h2>
-    <p data-i18n="proj_p">نمونه پروژه‌ها — قابل ویرایش با کارهای واقعی</p>
+    <span class="sec-tag" data-i18n="proj_tag">پروژهها</span>
+    <h2 data-i18n="proj_h">سوابق و تجربه کاری ما</h2>
+    <p data-i18n="proj_p">۱۲ پروژه اجراشده برای نهادهای دولتی و ادارات محلی</p>
   </div>
   <div class="proj-filter">
     <button class="active" data-filter="all" data-i18n="f_all">همه</button>
+    <button data-filter="road" data-i18n="f_road">سرکسازی</button>
     <button data-filter="build" data-i18n="f_build">ساختمانی</button>
-    <button data-filter="road" data-i18n="f_road">سرک‌سازی</button>
+    <button data-filter="security" data-i18n="f_sec">امنیتی</button>
   </div>
   <div class="proj-grid">
-    <div class="proj" data-cat="build"><div class="proj-img pi1"><span class="proj-status done" data-i18n="st_done">تکمیل‌شده</span>[تصویر پروژه ۱]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_build">ساختمانی</span><h3 data-i18n="pj1">ساختمان رهایشی چهار منزله</h3><div class="proj-loc">📍 <span data-i18n="pj1_loc">فیروزکوه، غور</span></div></div></div>
-    <div class="proj" data-cat="road"><div class="proj-img pi2"><span class="proj-status done" data-i18n="st_done">تکمیل‌شده</span>[تصویر پروژه ۲]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_road">سرک‌سازی</span><h3 data-i18n="pj2">سرک دسترسی ولسوالی</h3><div class="proj-loc">📍 <span data-i18n="pj2_loc">غور</span></div></div></div>
-    <div class="proj" data-cat="build"><div class="proj-img pi3"><span class="proj-status prog" data-i18n="st_prog">در حال اجرا</span>[تصویر پروژه ۳]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_build">ساختمانی</span><h3 data-i18n="pj3">دیوار حفاظتی مکتب</h3><div class="proj-loc">📍 <span data-i18n="pj3_loc">غور</span></div></div></div>
-    <div class="proj" data-cat="road"><div class="proj-img pi4"><span class="proj-status done" data-i18n="st_done">تکمیل‌شده</span>[تصویر پروژه ۴]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_road">سرک‌سازی</span><h3 data-i18n="pj4">کانال آبرسانی زراعتی</h3><div class="proj-loc">📍 <span data-i18n="pj4_loc">غور</span></div></div></div>
-    <div class="proj" data-cat="build"><div class="proj-img pi5"><span class="proj-status prog" data-i18n="st_prog">در حال اجرا</span>[تصویر پروژه ۵]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_build">ساختمانی</span><h3 data-i18n="pj5">ساختمان اداری</h3><div class="proj-loc">📍 <span data-i18n="pj5_loc">فیروزکوه، غور</span></div></div></div>
-    <div class="proj" data-cat="road"><div class="proj-img pi6"><span class="proj-status done" data-i18n="st_done">تکمیل‌شده</span>[تصویر پروژه ۶]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_road">سرک‌سازی</span><h3 data-i18n="pj6">پل کوچک ارتباطی</h3><div class="proj-loc">📍 <span data-i18n="pj6_loc">غور</span></div></div></div>
+    <div class="proj" data-cat="road"><div class="proj-img pi1"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر سرک دره بیدان]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_road">سرکسازی</span><h3 data-i18n="pj1">سرک دره بیدان — ۱۷ کیلومتر</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_mop">وزارت فواید عامه</span></div></div></div>
+    <div class="proj" data-cat="build"><div class="proj-img pi2"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر تعمیر اداری]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_build">ساختمانی</span><h3 data-i18n="pj2">تعمیر اداری ولسوالی تیوره</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_mud">وزارت شهرسازی</span></div></div></div>
+    <div class="proj" data-cat="road"><div class="proj-img pi3"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر استرکچر سرک]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_road">سرکسازی</span><h3 data-i18n="pj3">استرکچرهای سرک غور الی دولینه</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_mop">وزارت فواید عامه</span></div></div></div>
+    <div class="proj" data-cat="road"><div class="proj-img pi4"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر سرک لعل]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_road">سرکسازی</span><h3 data-i18n="pj4">سرک لعل و سرجنکل — ۱۰ کیلومتر</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_mop">وزارت فواید عامه</span></div></div></div>
+    <div class="proj" data-cat="build"><div class="proj-img pi5"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر کانکریت]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_build">ساختمانی</span><h3 data-i18n="pj5">کانکریتریزی سر پل الی دره قاضی</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_city">شاروالی غور</span></div></div></div>
+    <div class="proj" data-cat="build"><div class="proj-img pi6"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر شورای ولایتی]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_build">ساختمانی</span><h3 data-i18n="pj6">تعمیر اداری شورای ولایتی غور</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_mud">وزارت شهرسازی</span></div></div></div>
+    <div class="proj" data-cat="build"><div class="proj-img pi1"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر ریاست زراعت]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_build">ساختمانی</span><h3 data-i18n="pj7">تعمیر اداری ریاست زراعت غور</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_agri">ریاست زراعت غور</span></div></div></div>
+    <div class="proj" data-cat="security"><div class="proj-img pi2"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر تهانهجات بلخ]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_sec">امنیتی</span><h3 data-i18n="pj8">۶ باب تهانهجات پولیس سرحدی بلخ</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_moi">وزارت داخله</span></div></div></div>
+    <div class="proj" data-cat="build"><div class="proj-img pi3"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر مستوفیت]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_build">ساختمانی</span><h3 data-i18n="pj9">گارد روم و دیوار احاطوی مستوفیت غور</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_must">مستوفیت غور</span></div></div></div>
+    <div class="proj" data-cat="security"><div class="proj-img pi4"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر پوسته امنیتی]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_sec">امنیتی</span><h3 data-i18n="pj10">۸ باب پوستههای امنیتی غور</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_police">قوماندانی امنیه غور</span></div></div></div>
+    <div class="proj" data-cat="build"><div class="proj-img pi5"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر مدیریت ترافیک]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_build">ساختمانی</span><h3 data-i18n="pj11">مدیریت ترافیکی ولایت غور</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_police">قوماندانی امنیه غور</span></div></div></div>
+    <div class="proj" data-cat="road"><div class="proj-img pi6"><span class="proj-status done" data-i18n="st_done">تکمیلشده</span>[تصویر کانال]</div><div class="proj-body"><span class="proj-cat" data-i18n="c_road">آبرسانی</span><h3 data-i18n="pj12">کانال وازگونه شویج</h3><div class="proj-loc"><span class="proj-owner" data-i18n="owner_agri">ریاست زراعت غور</span></div></div></div>
+  </div>
+</section>
+
+<!-- ===== TEAM ===== -->
+<section class="reveal" style="background:var(--white)">
+  <div class="sec-head center">
+    <span class="sec-tag" data-i18n="team_tag">تیم ما</span>
+    <h2 data-i18n="team_h">کادر مدیریتی و تخنیکی</h2>
+    <p data-i18n="team_p">۶ متخصص در بخشهای رهبری، مالی، پروژه و کنترل کیفیت</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;max-width:1100px;margin:0 auto">
+    <div class="team-card"><div class="avatar">ن‌م</div><h4 data-i18n="tm1">الحاج نیک محمد فقیرزاده</h4><small data-i18n="tm1r">رییس شرکت</small></div>
+    <div class="team-card"><div class="avatar">ع‌م</div><h4 data-i18n="tm2">الحاج علی محمد فقیرزاده</h4><small data-i18n="tm2r">معاون شرکت</small></div>
+    <div class="team-card"><div class="avatar">ش‌ف</div><h4 data-i18n="tm3">انجینیر شامیر فقیرزاده</h4><small data-i18n="tm3r">آمر مالی</small></div>
+    <div class="team-card"><div class="avatar">ظ‌م</div><h4 data-i18n="tm4">انجینیر ظاهر محمدی</h4><small data-i18n="tm4r">مسئول پروژهها</small></div>
+    <div class="team-card"><div class="avatar">ج‌ن</div><h4 data-i18n="tm5">انجینیر جاوید نجیبزاده</h4><small data-i18n="tm5r">انجینیر ساحه</small></div>
+    <div class="team-card"><div class="avatar">م‌ج</div><h4 data-i18n="tm6">انجینیر محمد جمعه متین</h4><small data-i18n="tm6r">کنترل کیفیت</small></div>
+  </div>
+</section>
+
+<!-- ===== EQUIPMENT ===== -->
+<section class="equipment reveal" id="equipment">
+  <div class="sec-head center">
+    <span class="sec-tag" data-i18n="eq_tag">تجهیزات</span>
+    <h2 data-i18n="eq_h">ماشینآلات و تجهیزات ساختمانی</h2>
+    <p data-i18n="eq_p">۱۱ نوع ماشینآلات برای خاکبرداری، سرکسازی، حمل و تراکم</p>
+  </div>
+  <div class="equip-grid">
+    <div class="equip"><span class="equip-ico">🚜</span><h4 data-i18n="eq1">بیل میکانیکی</h4></div>
+    <div class="equip"><span class="equip-ico">🚛</span><h4 data-i18n="eq2">لودر</h4></div>
+    <div class="equip"><span class="equip-ico">🛤️</span><h4 data-i18n="eq3">گریدر</h4></div>
+    <div class="equip"><span class="equip-ico">⚙️</span><h4 data-i18n="eq4">غلک راهسازی</h4></div>
+    <div class="equip"><span class="equip-ico">🚚</span><h4 data-i18n="eq5">کامیون کمپرسی</h4></div>
+    <div class="equip"><span class="equip-ico">💧</span><h4 data-i18n="eq6">تانکر آبپاش</h4></div>
+    <div class="equip"><span class="equip-ico">🚗</span><h4 data-i18n="eq7">ماشین سواری</h4></div>
+    <div class="equip"><span class="equip-ico">🏗️</span><h4 data-i18n="eq8">کرین</h4></div>
+    <div class="equip"><span class="equip-ico">🔨</span><h4 data-i18n="eq9">کمپروسور (سنگکن)</h4></div>
+    <div class="equip"><span class="equip-ico">🛠️</span><h4 data-i18n="eq10">و بیراتور دستی</h4></div>
+    <div class="equip"><span class="equip-ico">✂️</span><h4 data-i18n="eq11">کاتر برش</h4></div>
   </div>
 </section>
 
@@ -393,14 +463,16 @@
 <section class="steps reveal" id="steps">
   <div class="sec-head center">
     <span class="sec-tag" data-i18n="steps_tag">مراحل کار</span>
-    <h2 data-i18n="steps_h">از اولین تماس تا تحویل پروژه</h2>
-    <p data-i18n="steps_p">هر مرحله شفاف، مستند و قابل پیگیری</p>
+    <h2 data-i18n="steps_h">روش مدیریت و اجرای پروژه</h2>
+    <p data-i18n="steps_p">از اولین تماس تا تحویل نهایی — هر مرحله شفاف و مستند</p>
   </div>
   <div class="steps-grid">
-    <div class="step"><div class="step-num">۱</div><h3 data-i18n="stp1">مشوره و بازدید</h3><p data-i18n="stp1p">بازدید ساحه و بررسی نیاز کارفرما</p></div>
-    <div class="step"><div class="step-num">۲</div><h3 data-i18n="stp2">طرح و برآورد</h3><p data-i18n="stp2p">تهیه نقشه و برآورد دقیق هزینه</p></div>
-    <div class="step"><div class="step-num">۳</div><h3 data-i18n="stp3">اجرا با نظارت</h3><p data-i18n="stp3p">اجرای پروژه با کنترل کیفیت</p></div>
-    <div class="step"><div class="step-num">۴</div><h3 data-i18n="stp4">تحویل پروژه</h3><p data-i18n="stp4p">تحویل نهایی همراه با مستندات</p></div>
+    <div class="step"><div class="step-num">۱</div><h3 data-i18n="stp1">بررسی قرارداد</h3><p data-i18n="stp1p">مطالعه شرایط، نقشهها و مشخصات تخنیکی</p></div>
+    <div class="step"><div class="step-num">۲</div><h3 data-i18n="stp2">برنامهریزی و تجهیز</h3><p data-i18n="stp2p">تنظیم نیروی بشری، ماشینآلات و مصالح</p></div>
+    <div class="step"><div class="step-num">۳</div><h3 data-i18n="stp3">اجرای عملیات</h3><p data-i18n="stp3p">انجام فعالیتها مطابق برنامه و روشهای تخنیکی</p></div>
+    <div class="step"><div class="step-num">۴</div><h3 data-i18n="stp4">نظارت و گزارشدهی</h3><p data-i18n="stp4p">پیگیری پیشرفت و ثبت فعالیتها</p></div>
+    <div class="step"><div class="step-num">۵</div><h3 data-i18n="stp5">کنترل کیفیت</h3><p data-i18n="stp5p">بررسی کیفیت مصالح و رفع موارد عدم مطابقت</p></div>
+    <div class="step"><div class="step-num">۶</div><h3 data-i18n="stp6">تحویل و تکمیل</h3><p data-i18n="stp6p">تکمیل نواقص، مستندسازی و تحویل نهایی</p></div>
   </div>
 </section>
 
@@ -408,19 +480,19 @@
 <section class="features reveal">
   <div class="sec-head center">
     <span class="sec-tag" data-i18n="feat_tag">چرا ما؟</span>
-    <h2 data-i18n="feat_h">مزیت‌های همکاری با ما</h2>
+    <h2 data-i18n="feat_h">مزیتهای همکاری با ما</h2>
   </div>
   <div class="feat-grid">
-    <div class="feat"><span class="feat-ico">✅</span><h3 data-i18n="ft1">کیفیت تضمین‌شده</h3><p data-i18n="ft1p">کنترل کیفیت در هر مرحله</p></div>
-    <div class="feat"><span class="feat-ico">⏱️</span><h3 data-i18n="ft2">تحویل به‌موقع</h3><p data-i18n="ft2p">تعهد به زمان‌بندی توافق‌شده</p></div>
-    <div class="feat"><span class="feat-ico">👷</span><h3 data-i18n="ft3">تیم مجرب</h3><p data-i18n="ft3p">انجنیران متخصص و باتجربه</p></div>
-    <div class="feat"><span class="feat-ico">💰</span><h3 data-i18n="ft4">قیمت شفاف</h3><p data-i18n="ft4p">برآورد دقیق بدون هزینه پنهان</p></div>
+    <div class="feat"><span class="feat-ico">✅</span><h3 data-i18n="ft1">کیفیت تضمینشده</h3><p data-i18n="ft1p">کنترل کیفیت همزمان با اجرا</p></div>
+    <div class="feat"><span class="feat-ico">📜</span><h3 data-i18n="ft2">مجوز رسمی</h3><p data-i18n="ft2p">جواز D-03-869 وزارت صنعت و تجارت</p></div>
+    <div class="feat"><span class="feat-ico">👷</span><h3 data-i18n="ft3">تیم مسلکی</h3><p data-i18n="ft3p">۶ انجنیر متخصص و باتجربه</p></div>
+    <div class="feat"><span class="feat-ico">🏗️</span><h3 data-i18n="ft4">تجهیزات کامل</h3><p data-i18n="ft4p">۱۱ نوع ماشینآلات ساختمانی</p></div>
   </div>
 </section>
 
 <!-- ===== CTA ===== -->
 <div class="cta reveal">
-  <h2 data-i18n="cta_h">آماده شروع پروژه‌تان هستید؟</h2>
+  <h2 data-i18n="cta_h">آماده شروع پروژهتان هستید؟</h2>
   <p data-i18n="cta_p">برای بازدید و برآورد رایگان همین حالا با ما تماس بگیرید</p>
   <a href="https://wa.me/93796606029" class="btn" data-i18n="cta_b">تماس واتساپ</a>
 </div>
@@ -434,12 +506,13 @@
   </div>
   <div class="contact-wrap">
     <div class="contact-info">
-      <p><span class="ci">📍</span><span data-i18n="con_addr">ولایت غور، افغانستان</span></p>
-      <p><span class="ci">📞</span><a href="tel:+93796606029">+93 79 660 6029</a></p>
-      <p><span class="ci">💬</span><a href="https://wa.me/93796606029" data-i18n="con_wa">واتساپ</a></p>
+      <p><span class="ci">📍</span><span data-i18n="con_addr">ولایت غور، کوچه سره میاشت، جوار دفتر هلال احمر</span></p>
+      <p><span class="ci">📞</span><a href="tel:+9378777678">۰۷۸۷۷۷۶۷۸</a> — <a href="tel:+93798404842">۰۷۹۸۴۰۴۸۴۲</a> — <a href="tel:+93702094144">۰۷۰۲۰۹۴۱۴۴</a></p>
+      <p><span class="ci">📱</span><a href="https://wa.me/93796606029">+93 79 660 6029 (واتساپ)</a></p>
+      <p><span class="ci">✉️</span><a href="mailto:Shapopalzai1393@gmail.com">Shapopalzai1393@gmail.com</a></p>
       <p><span class="ci">🕐</span><span data-i18n="con_hours">شنبه تا پنجشنبه — ۸ صبح تا ۵ عصر</span></p>
     </div>
-    <form class="form" onsubmit="event.preventDefault();alert('پیام شما ثبت شد — نسخه نهایی به ایمیل یا واتساپ وصل می‌شود.');">
+    <form class="form" onsubmit="event.preventDefault();alert('پیام شما ثبت شد — نسخه نهایی به ایمیل یا واتساپ وصل میشود.');">
       <input type="text" data-i18n-ph="f_name" placeholder="نام و تخلص">
       <input type="tel" data-i18n-ph="f_phone" placeholder="شماره تماس">
       <textarea data-i18n-ph="f_msg" placeholder="توضیحات پروژه"></textarea>
@@ -452,26 +525,34 @@
 <footer>
   <div class="foot-grid">
     <div class="foot-brand">
-      <div class="logo"><div class="logo-mark">پ‌ب</div><div class="logo-text"><span data-i18n="brand">برادران پوپلزی غور</span><small data-i18n="brand_sub">ساختمانی و سرکسازی</small></div></div>
-      <p data-i18n="foot_about">شرکت ساختمانی و سرکسازی برادران پوپلزی غور — متعهد به کیفیت، زمان‌بندی و اعتماد کارفرمایان در غور و سراسر افغانستان.</p>
+      <div class="logo"><div class="logo-mark">پ‌ب</div><div class="logo-text"><span data-i18n="brand">برادران پوپلزی غوری</span><small data-i18n="brand_sub">ساختمانی و سرکسازی لمیتد</small></div></div>
+      <p data-i18n="foot_about">شرکت ساختمانی و سرکسازی برادران پوپلزی غوری لمیتد — مجوز رسمی D-03-869. متعهد به کیفیت، زمانبندی و اعتماد کارفرمایان در غور و سراسر افغانستان.</p>
     </div>
     <div class="foot">
-      <h4 data-i18n="foot_links">لینک‌های سریع</h4>
+      <h4 data-i18n="foot_links">لینکهای سریع</h4>
       <a href="#about" data-i18n="nav_about">درباره ما</a>
       <a href="#services" data-i18n="nav_services">خدمات</a>
-      <a href="#projects" data-i18n="nav_projects">پروژه‌ها</a>
-      <a href="#contact" data-i18n="nav_contact">تماس</a>
+      <a href="#projects" data-i18n="nav_projects">پروژهها</a>
+      <a href="#equipment" data-i18n="nav_equip">تجهیزات</a>
+    </div>
+    <div class="foot">
+      <h4 data-i18n="foot_info">اطلاعات شرکت</h4>
+      <a href="#">📜 D-03-869</a>
+      <a href="#">🏢 Reg: 37570</a>
+      <a href="#">🔢 TIN: 1026562205</a>
+      <a href="#">📅 <span data-i18n="est">تأسیس ۱۳۹۰</span></a>
     </div>
     <div class="foot">
       <h4 data-i18n="foot_contact">تماس</h4>
-      <a href="tel:+93796606029">📞 +93 79 660 6029</a>
-      <a href="https://wa.me/93796606029">💬 واتساپ</a>
-      <a href="#">📍 <span data-i18n="con_addr">ولایت غور، افغانستان</span></a>
+      <a href="tel:+9378777678">📞 ۰۷۸۷۷۷۶۷۸</a>
+      <a href="https://wa.me/93796606029">💬 WhatsApp</a>
+      <a href="mailto:Shapopalzai1393@gmail.com">✉️ ایمیل</a>
+      <a href="#">📍 <span data-i18n="con_addr_short">ولایت غور</span></a>
     </div>
   </div>
   <div class="foot-bottom">
-    <div data-i18n="foot_copy">© ۱۴۰۵ شرکت ساختمانی و سرکسازی برادران پوپلزی غور — تمام حقوق محفوظ است.</div>
-    <span class="design-credit" data-i18n="foot_design">طراحی: شفقت‌الله انوری</span>
+    <div data-i18n="foot_copy">© ۱۴۰۵ شرکت ساختمانی و سرکسازی برادران پوپلزی غوری لمیتد — تمام حقوق محفوظ است.</div>
+    <span class="design-credit" data-i18n="foot_design">طراحی: شفقتالله انوری</span>
   </div>
 </footer>
 
@@ -553,59 +634,75 @@ const faPlaceholder = {};
 document.querySelectorAll('[data-i18n-ph]').forEach(el => { faPlaceholder[el.dataset.i18nPh] = el.placeholder; });
 
 const en = {
-  brand:"Popalzai Brothers Ghor", brand_sub:"Construction & Road Building", nav_about:"About", nav_services:"Services", nav_projects:"Projects", nav_steps:"Process", nav_contact:"Contact", cta_head:"Contact",
-  s1_badge:"Serving the People of Ghor Since 2017", s1_h:"Building a <em>Reliable</em> Future in Ghor", s1_p:"Popalzai Brothers Ghor Construction & Road Building Co. — delivering residential, commercial and road projects with guaranteed quality.", s1_b1:"Request Free Estimate", s1_b2:"View Projects",
-  s2_badge:"Building Services", s2_h:"Building <em>Residential and Commercial Structures</em> with Quality", s2_p:"From foundation to finishing — with quality control at every stage and direct supervision by experienced engineers.", s2_b1:"Building Services", s2_b2:"Free Consultation",
-  s3_badge:"Road & Bridge Construction", s3_h:"Building <em>Roads and Bridges</em> to Engineering Standards", s3_p:"Excavation, sub-base, drainage and asphalt with modern equipment — connecting villages and districts.", s3_b1:"Road Services", s3_b2:"Road Projects",
-  s4_badge:"Management & Team", s4_h:"Experienced Leadership, a <em>Committed</em> Team", s4_p:"Led by President Nik Mohammad Faqirzadeh and Vice President Ali Mohammad Faqirzadeh — with expert engineers and skilled staff.", s4_b1:"About Us", s4_b2:"Contact Us",
+  license_bar:"✅ Officially Registered Company — License No. D-03-869, Ministry of Industry & Commerce of Afghanistan",
+  brand:"Popalzai Ghori Brothers", brand_sub:"Construction & Road Co. Ltd.", nav_about:"About", nav_services:"Services", nav_projects:"Projects", nav_equip:"Equipment", nav_contact:"Contact", cta_head:"Contact",
+  s1_badge:"Serving the People of Ghor Since 2011", s1_h:"Building a <em>Reliable</em> Future in Ghor", s1_p:"Popalzai Ghori Brothers Construction & Road Co. Ltd. — Official License D-03-869. Delivering residential, commercial and road projects with guaranteed quality.", s1_b1:"Request Free Estimate", s1_b2:"View Projects",
+  s2_badge:"12 Successful Government Projects", s2_h:"Building <em>Administrative and Residential Structures</em> with Quality", s2_p:"Partnering with Ministry of Public Works, Ministry of Urban Development, Ministry of Interior, Municipality and other agencies — with quality control at every stage.", s2_b1:"Our Projects", s2_b2:"Free Consultation",
+  s3_badge:"Road & Infrastructure", s3_h:"Building <em>Roads and Bridges</em> with Modern Machinery", s3_p:"17 km Dara Bedan road, 10 km Lal wa Sarjangal — with complete excavation, grading and asphalt equipment.", s3_b1:"Our Equipment", s3_b2:"Road Projects",
+  s4_badge:"Management & Professional Team", s4_h:"Experienced Leadership, a <em>Committed</em> Team", s4_p:"Led by Alhaj Nik Mohammad Faqirzadeh and Vice President Alhaj Ali Mohammad Faqirzadeh — with 6 expert engineers in finance, projects and quality control.", s4_b1:"About Us", s4_b2:"Contact Us",
   scroll:"Scroll",
-  st1:"Completed Projects", st2:"Years of Experience", st3:"Staff & Engineers", st4:"Client Satisfaction",
-  about_tag:"About Us", about_h:"A Company Committed to Quality and Trust", about_p1:"Popalzai Brothers Ghor Construction & Road Building Co., led by President Nik Mohammad Faqirzadeh and Vice President Ali Mohammad Faqirzadeh, provides construction, road building, supervision, and structural design services in Ghor Province, Afghanistan.", about_p2:"With an experienced engineering team, modern equipment and commitment to schedules, we deliver projects with quality and full transparency.",
-  about_years:"+8", about_years_l:"Years of Experience",
-  t1_name:"Nik Mohammad Faqirzadeh", t1_role:"President", t2_name:"Ali Mohammad Faqirzadeh", t2_role:"Vice President",
+  st1:"Completed Projects", st2:"Years of Experience", st3:"Staff & Engineers", st4:"Heavy Machinery",
+  about_tag:"About Us", about_h:"A Company Committed to Quality and Trust", about_p1:"Popalzai Ghori Brothers Construction & Road Co. Ltd. was established in 2011 and operates in construction, road building, facility construction, infrastructure and civil projects.", about_p2:"With strong management, professional staff and construction machinery, the company has the capacity to execute diverse projects in different conditions. Work experience includes collaboration with the Ministry of Public Works, Ministry of Urban Development, Ministry of Interior and Ghor Municipality.",
+  about_years:"+15", about_years_l:"Years of Experience",
+  lic_h:"📜 Official Company License", lic_p:"License No: D-03-869 | Reg No: 37570 | TIN: 1026562205 — Issued by Ministry of Industry & Commerce of Afghanistan",
+  t1_name:"Alhaj Nik Mohammad Faqirzadeh", t1_role:"President", t2_name:"Alhaj Ali Mohammad Faqirzadeh", t2_role:"Vice President",
   serv_tag:"Our Services", serv_h:"Our Expertise in Construction & Roads", serv_p:"Complete services from design to delivery — with quality and commitment",
-  sv1:"Building Construction", sv1p:"Residential and commercial buildings with quality control", sv2:"Road & Bridge Construction", sv2p:"Standards-compliant roads and bridges", sv3:"Project Supervision", sv3p:"Quality and progress control at every stage", sv4:"Structural Design", sv4p:"Earthquake-resistant design with modern software", sv5:"Estimation & Quantity Survey", sv5p:"Accurate cost and material estimates with no hidden costs", sv6:"Repair & Renovation", sv6p:"Repair and renovation of existing buildings",
-  proj_tag:"Projects", proj_h:"A Look at Our Work", proj_p:"Sample projects — replaceable with real work",
-  f_all:"All", f_build:"Building", f_road:"Road",
-  c_build:"Building", c_road:"Road", st_done:"Completed", st_prog:"In Progress",
-  pj1:"Four-Storey Residential Building", pj1_loc:"Firozkoh, Ghor", pj2:"District Access Road", pj2_loc:"Ghor", pj3:"School Protective Wall", pj3_loc:"Ghor", pj4:"Agricultural Water Canal", pj4_loc:"Ghor", pj5:"Administrative Building", pj5_loc:"Firozkoh, Ghor", pj6:"Small Connecting Bridge", pj6_loc:"Ghor",
-  steps_tag:"Process", steps_h:"From First Contact to Project Delivery", steps_p:"Every step is transparent, documented and trackable",
-  stp1:"Consultation & Site Visit", stp1p:"Site visit and client needs assessment", stp2:"Design & Estimate", stp2p:"Drawings and accurate cost estimate", stp3:"Execution with Supervision", stp3p:"Project execution with quality control", stp4:"Project Handover", stp4p:"Final delivery with documentation",
+  sv1:"Building Construction", sv1p:"Residential, commercial and administrative buildings", sv2:"Road & Bridge Construction", sv2p:"Excavation, grading, compaction and asphalt", sv3:"Project Supervision", sv3p:"Quality and progress control at every stage", sv4:"Structures & Infrastructure", sv4p:"Infrastructure and reinforcement works", sv5:"Canal & Water Supply", sv5p:"Construction and cleaning of irrigation canals", sv6:"Facilities & Electrical", sv6p:"Building electrical and water supply systems",
+  proj_tag:"Projects", proj_h:"Our Work Experience", proj_p:"12 projects executed for government agencies and local administrations",
+  f_all:"All", f_road:"Road", f_build:"Building", f_sec:"Security",
+  c_road:"Road", c_build:"Building", c_sec:"Security", st_done:"Completed",
+  owner_mop:"Ministry of Public Works", owner_mud:"Ministry of Urban Development", owner_moi:"Ministry of Interior", owner_city:"Ghor Municipality", owner_agri:"Ghor Agriculture Dept.", owner_must:"Ghor Revenue Office", owner_police:"Ghor Police HQ",
+  pj1:"Dara Bedan Road — 17 km", pj2:"Taywara District Administrative Building", pj3:"Ghor to Dolina Road Structures", pj4:"Lal wa Sarjangal Road — 10 km", pj5:"Concrete Work — Sar-e-Pul to Dara Qazi", pj6:"Ghor Provincial Council Building", pj7:"Ghor Agriculture Department Building", pj8:"6 Border Police Facilities — Balkh", pj9:"Ghor Revenue Office Guard Room & Wall", pj10:"8 Security Checkpoints — Ghor", pj11:"Ghor Traffic Management Building", pj12:"Wazgona Shooj Canal",
+  team_tag:"Our Team", team_h:"Management & Technical Staff", team_p:"6 specialists in leadership, finance, projects and quality control",
+  tm1:"Alhaj Nik Mohammad Faqirzadeh", tm1r:"President", tm2:"Alhaj Ali Mohammad Faqirzadeh", tm2r:"Vice President", tm3:"Eng. Shamir Faqirzadeh", tm3r:"Finance Manager", tm4:"Eng. Zahir Mohammadi", tm4r:"Projects Manager", tm5:"Eng. Jawid Najibzadeh", tm5r:"Site Engineer", tm6:"Eng. Mohammad Juma Matin", tm6r:"Quality Control",
+  eq_tag:"Equipment", eq_h:"Construction Machinery & Equipment", eq_p:"11 types of machinery for excavation, road building, transport and compaction",
+  eq1:"Excavator", eq2:"Loader", eq3:"Grader", eq4:"Road Roller", eq5:"Dump Truck", eq6:"Water Tanker", eq7:"Passenger Vehicle", eq8:"Crane", eq9:"Compressor (Rock Breaker)", eq10:"Hand Vibrator", eq11:"Cutting Machine",
+  steps_tag:"Process", steps_h:"Project Management Methodology", steps_p:"From first contact to final handover — every step transparent and documented",
+  stp1:"Contract Review", stp1p:"Study terms, drawings and technical specs", stp2:"Planning & Mobilization", stp2p:"Arrange workforce, machinery and materials", stp3:"Execution", stp3p:"Perform activities per approved plan and methods", stp4:"Supervision & Reporting", stp4p:"Track progress and document activities", stp5:"Quality Control", stp5p:"Inspect materials and resolve non-conformities", stp6:"Handover", stp6p:"Complete punch list, document and deliver",
   feat_tag:"Why Us?", feat_h:"Advantages of Working with Us",
-  ft1:"Guaranteed Quality", ft1p:"Quality control at every stage", ft2:"On-Time Delivery", ft2p:"Commitment to agreed schedule", ft3:"Experienced Team", ft3p:"Expert and skilled engineers", ft4:"Transparent Pricing", ft4p:"Accurate estimates with no hidden costs",
+  ft1:"Guaranteed Quality", ft1p:"Quality control alongside execution", ft2:"Official License", ft2p:"D-03-869, Ministry of Industry & Commerce", ft3:"Professional Team", ft3p:"6 expert and experienced engineers", ft4:"Full Equipment", ft4p:"11 types of construction machinery",
   cta_h:"Ready to Start Your Project?", cta_p:"Call us now for a free site visit and estimate", cta_b:"WhatsApp Contact",
   con_tag:"Contact", con_h:"Get in Touch", con_p:"For consultation and free estimate — we are here to help",
-  con_addr:"Ghor Province, Afghanistan", con_wa:"WhatsApp", con_hours:"Saturday to Thursday — 8 AM to 5 PM",
+  con_addr:"Ghor Province, Sar-e-Mahesht Street, next to Red Crescent Office", con_hours:"Saturday to Thursday — 8 AM to 5 PM",
   f_name:"Full Name", f_phone:"Phone Number", f_msg:"Project details", f_send:"Send Message",
-  foot_about:"Popalzai Brothers Ghor Construction & Road Building Co. — committed to quality, schedules and client trust in Ghor and across Afghanistan.", foot_links:"Quick Links", foot_contact:"Contact", foot_copy:"© 2026 Popalzai Brothers Ghor Construction & Road Building Co. — All rights reserved.", foot_design:"Design: Shafiqatullah Anwari"
+  foot_about:"Popalzai Ghori Brothers Construction & Road Co. Ltd. — Official License D-03-869. Committed to quality, schedules and client trust in Ghor and across Afghanistan.", foot_links:"Quick Links", foot_info:"Company Info", foot_contact:"Contact", est:"Established 2011", con_addr_short:"Ghor Province",
+  foot_copy:"© 2026 Popalzai Ghori Brothers Construction & Road Co. Ltd. — All rights reserved.", foot_design:"Design: Shafiqatullah Anwari"
 };
 
 const ps = {
-  brand:"د غور پوپلزی وروڼه", brand_sub:"ساختماني او سړک جوړونه", nav_about:"زموږ په اړه", nav_services:"خدمات", nav_projects:"پروژې", nav_steps:"کاري مرحلې", nav_contact:"اړیکه", cta_head:"اړیکه",
-  s1_badge:"له ۱۳۹۶ راهیسې د غور خلکو په خدمت کې", s1_h:"په غور کې د <em>باوري</em> راتلونکي جوړول", s1_p:"د غور د پوپلزی وروڼو ساختماني او سړک جوړونې شرکت — د تضمین شوي کیفیت سره اوسیدونکي، سوداګریز او سړک پروژې.", s1_b1:"د وړیا اټکل غوښتنه", s1_b2:"پروژې وګورئ",
-  s2_badge:"ساختماني خدمات", s2_h:"د <em>اوسیدونکو او سوداګریزو ساختمانونو</em> جوړونه د کیفیت سره", s2_p:"له بنسټ څخه تر پایکار — په هر پړاو کې د کیفیت کنټرول او د تجربه لرونکو انجنیرانو مستقیم څارنې سره.", s2_b1:"ساختماني خدمات", s2_b2:"وړیا مشوره",
-  s3_badge:"سړک او پل جوړونه", s3_h:"د <em>سړک او پل</em> جوړونه د انجنیري معیارونو مطابق", s3_p:"د عصري تجهیزاتو سره خاکبرداري، زیربنا، کانالیزاسیون او اسفالت — د کلو او ولسوالیو نښلولو لپاره.", s3_b1:"د سړک خدمات", s3_b2:"د سړک پروژې",
-  s4_badge:"مدیریت او ټیم", s4_h:"تجربه لرونکې مشرۍ، <em>ژمن</em> ټیم", s4_p:"د رییس نیک محمد فقیرزاده او مرستیال علي محمد فقیرزاده په مشرۍ — د متخصصو انجنیرانو او تجربه لرونکو کارکوونکو سره.", s4_b1:"زموږ په اړه", s4_b2:"اړیکه",
+  license_bar:"✅ په رسمي توګه ثبت شوی شرکت — جواز شمیره D-03-869، د افغانستان د صنعت او سوداګرۍ وزارت",
+  brand:"د غور پوپلزی وروڼه", brand_sub:"ساختماني او سړک جوړونې شرکت", nav_about:"زموږ په اړه", nav_services:"خدمات", nav_projects:"پروژې", nav_equip:"تجهیزات", nav_contact:"اړیکه", cta_head:"اړیکه",
+  s1_badge:"له ۱۳۹۰ راهیسې د غور خلکو په خدمت کې", s1_h:"په غور کې د <em>باوري</em> راتلونکي جوړول", s1_p:"د غور د پوپلزی وروڼو ساختماني او سړک جوړونې شرکت — رسمي جواز D-03-869. د تضمین شوي کیفیت سره اوسیدونکي، سوداګریز او سړک پروژې.", s1_b1:"د وړیا اټکل غوښتنه", s1_b2:"پروژې وګورئ",
+  s2_badge:"۱۲ بریالۍ دولتي پروژې", s2_h:"د <em>اداري او اوسیدونکو ساختمانونو</em> جوړونه د کیفیت سره", s2_p:"د فواید عامې وزارت، د ښار جوړونې وزارت، د کورنیو چارو وزارت، شاروالۍ او نورو ادارو سره همکاري — په هر پړاو کې د کیفیت کنټرول سره.", s2_b1:"زموږ پروژې", s2_b2:"وړیا مشوره",
+  s3_badge:"سړک او زیربنا", s3_h:"د <em>سړک او پل</em> جوړونه د عصري ماشینونو سره", s3_p:"۱۷ کیلومتره د دره بیدان سړک، ۱۰ کیلومتره لعل او سرجنګل — د بشپړ خاکبرداري، تسطیح او اسفالت تجهیزاتو سره.", s3_b1:"زموږ تجهیزات", s3_b2:"د سړک پروژې",
+  s4_badge:"مدیریت او مسلکي ټیم", s4_h:"تجربه لرونکې مشرۍ، <em>ژمن</em> ټیم", s4_p:"د حاجي نیک محمد فقیرزاده او مرستیال حاجي علي محمد فقیرزاده په مشرۍ — د مالي، پروژې او کیفیت کنټرول برخو کې ۶ متخصص انجنیران.", s4_b1:"زموږ په اړه", s4_b2:"اړیکه",
   scroll:"سکرول",
-  st1:"بشپړې شوې پروژې", st2:"کلن تجربه", st3:"کارکوونکي او انجنیران", st4:"د کارفرما رضایت",
-  about_tag:"زموږ په اړه", about_h:"یو شرکت چې کیفیت او باور ته ژمن دی", about_p1:"د غور د پوپلزی وروڼو ساختماني او سړک جوړونې شرکت چې مشري یې نیک محمد فقیرزاده او مرستیالي یې علي محمد فقیرزاده کوي، په غور ولایت کې د ساختمان جوړونې، سړک جوړونې، څارنې او سازې محاسبې خدمات وړاندې کوي.", about_p2:"د تجربه لرونکي انجنیري ټیم، عصري تجهیزاتو او د مهالوړاندې ژمنتیا سره، پروژې په کیفیت او بشپړ شفافیت سره سپارو.",
-  about_years:"+۸", about_years_l:"کلن تجربه",
-  t1_name:"نیک محمد فقیرزاده", t1_role:"د شرکت رییس", t2_name:"علي محمد فقیرزاده", t2_role:"مرستیال",
+  st1:"بشپړې شوې پروژې", st2:"کلن تجربه", st3:"کارکوونکي او انجنیران", st4:"درنې ماشینونه",
+  about_tag:"زموږ په اړه", about_h:"یو شرکت چې کیفیت او باور ته ژمن دی", about_p1:"د غور د پوپلزی وروڼو ساختماني او سړک جوړونې شرکت په ۱۳۹۰ کال کې تاسیس شو او په ساختمان جوړونه، سړک جوړونه، تاسیساتو، زیربناوو او عمراني پروژو کې فعالیت کوي.", about_p2:"د پیاوړي مدیریت، مسلکي کادر او ساختماني ماشینونو سره، شرکت په مختلفو شرایطو کې د بیلابیلو پروژو اجرا ظرفیت لري. کاري تجربه د فواید عامې وزارت، ښار جوړونې وزارت، کورنیو چارو وزارت او غور شاروالۍ سره همکاري شامله ده.",
+  about_years:"+۱۵", about_years_l:"کلن تجربه",
+  lic_h:"📜 رسمي د شرکت جواز", lic_p:"د جواز شمیره: D-03-869 | د ثبت شمیره: 37570 | TIN: 1026562205 — د افغانستان د صنعت او سوداګرۍ وزارت لخوا صادر شوی",
+  t1_name:"حاجي نیک محمد فقیرزاده", t1_role:"د شرکت رییس", t2_name:"حاجي علي محمد فقیرزاده", t2_role:"د شرکت مرستیال",
   serv_tag:"زموږ خدمات", serv_h:"زموږ تخصص په ساختمان او سړک کې", serv_p:"له ډیزاین څخه تر سپارلو بشپړ خدمات — د کیفیت او ژمنتیا سره",
-  sv1:"ساختمان جوړونه", sv1p:"اوسیدونکي او سوداګریز ساختمانونه د کیفیت کنټرول سره", sv2:"سړک او پل جوړونه", sv2p:"د معیار مطابق سړک او پل", sv3:"د پروژې څارنه", sv3p:"په هر پړاو کې د کیفیت او پرمختګ کنټرول", sv4:"سازې ډیزاین", sv4p:"د زلزلې مقاوم ډیزاین د عصري سافټویر سره", sv5:"اټکل او متره", sv5p:"د لګښت او موادو دقیق اټکل پرته له پټ لګښت", sv6:"ترمیم او بیا جوړونه", sv6p:"د موجوده ساختمانونو ترمیم او بیا جوړونه",
-  proj_tag:"پروژې", proj_h:"زموږ کارونو ته یوه کتنه", proj_p:"نمونه پروژې — د بدلون وړ",
-  f_all:"ټول", f_build:"ساختماني", f_road:"سړک جوړونه",
-  c_build:"ساختماني", c_road:"سړک جوړونه", st_done:"بشپړ شوی", st_prog:"په جریان کې",
-  pj1:"څلور پوړیز اوسیدونکی ساختمان", pj1_loc:"فیروزکوه، غور", pj2:"د ولسوالۍ د لاسرسي سړک", pj2_loc:"غور", pj3:"د مکتب محافظتي دیوال", pj3_loc:"غور", pj4:"زراعتي اوبو کانال", pj4_loc:"غور", pj5:"اداري ساختمان", pj5_loc:"فیروزکوه، غور", pj6:"کوچنی نښلونکی پل", pj6_loc:"غور",
-  steps_tag:"کاري مرحلې", steps_h:"له لومړنۍ اړیکې څخه تر پروژې سپارلو", steps_p:"هر پړاو روښانه، مستند او د تعقیب وړ دی",
-  stp1:"مشوره او کتنه", stp1p:"د ساحې کتنه او د کارفرما اړتیاوې", stp2:"ډیزاین او اټکل", stp2p:"نقشه او دقیق لګښت اټکل", stp3:"د څارنې سره اجرا", stp3p:"د کیفیت کنټرول سره پروژې اجرا", stp4:"پروژې سپارل", stp4p:"د اسنادو سره نهایي سپارل",
+  sv1:"ساختمان جوړونه", sv1p:"اوسیدونکي، سوداګریز او اداري ساختمانونه", sv2:"سړک او پل جوړونه", sv2p:"خاکبرداري، تسطیح، تراکم او اسفالت", sv3:"د پروژې څارنه", sv3p:"په هر پړاو کې د کیفیت او پرمختګ کنټرول", sv4:"سازه او زیربنا", sv4p:"د زیربناوو او تحکیماتو اجرا", sv5:"کانال او اوبو رسول", sv5p:"د اوبو رسولو کانالونو جوړونه او پاکول", sv6:"تاسیسات او بریښنا", sv6p:"د ساختمانونو بریښنا او اوبو رسولو سیستمونه",
+  proj_tag:"پروژې", proj_h:"زموږ کاري تجربه", proj_p:"۱۲ پروژې د دولتي ادارو او محلي ادارو لپاره اجرا شوې",
+  f_all:"ټول", f_road:"سړک", f_build:"ساختماني", f_sec:"امنیتي",
+  c_road:"سړک", c_build:"ساختماني", c_sec:"امنیتي", st_done:"بشپړ شوی",
+  owner_mop:"د فواید عامې وزارت", owner_mud:"د ښار جوړونې وزارت", owner_moi:"د کورنیو چارو وزارت", owner_city:"غور شاروالۍ", owner_agri:"د غور د زراعت ریاست", owner_must:"د غور مستوفیت", owner_police:"د غور امنیه قومانداني",
+  pj1:"د دره بیدان سړک — ۱۷ کیلومتره", pj2:"د تیوره ولسوالۍ اداري تعمیر", pj3:"د غور تر دولینې د سړک استرکچرونه", pj4:"د لعل او سرجنګل سړک — ۱۰ کیلومتره", pj5:"د سر پل تر دره قاضي کانکریټ ریزي", pj6:"د غور ولایتي شورا اداري تعمیر", pj7:"د غور د زراعت ریاست اداري تعمیر", pj8:"۶ بابه تهناجاټ د بلخ سرحدي پولیسو", pj9:"د غور مستوفیت ګارد روم او احاطوي دیوال", pj10:"۸ بابه امنیتي پوستې — غور", pj11:"د غور د ترافیک مدیریت تعمیر", pj12:"د وازګونې شویج کانال",
+  team_tag:"زموږ ټیم", team_h:"مدیریتي او تخنیکي کادر", team_p:"۶ متخصصین په مشرۍ، مالي، پروژې او کیفیت کنټرول کې",
+  tm1:"حاجي نیک محمد فقیرزاده", tm1r:"د شرکت رییس", tm2:"حاجي علي محمد فقیرزاده", tm2r:"د شرکت مرستیال", tm3:"انجینیر شامیر فقیرزاده", tm3r:"مالي آمر", tm4:"انجینیر ظاهر محمدي", tm4r:"د پروژو مسئول", tm5:"انجینیر جاوید نجیب زاده", tm5r:"ساحوي انجینیر", tm6:"انجینیر محمد جمعه متین", tm6r:"کیفیت کنټرول",
+  eq_tag:"تجهیزات", eq_h:"ساختماني ماشینونه او تجهیزات", eq_p:"۱۱ ډوله ماشینونه د خاکبرداري، سړک جوړونې، انتقال او تراکم لپاره",
+  eq1:"بیل میکانیکي", eq2:"لوډر", eq3:"ګریډر", eq4:"د سړک غلک", eq5:"کمپرسي کامیون", eq6:"د اوبو تانکر", eq7:"سواری ماشین", eq8:"کرین", eq9:"کمپروسور (ډبرې ماتونکی)", eq10:"لاسي وایبریټر", eq11:"د پرې کولو ماشین",
+  steps_tag:"کاري مرحلې", steps_h:"د پروژې مدیریت او اجرا طریقه", steps_p:"له لومړنۍ اړیکې څخه تر نهایي سپارلو — هر پړاو روښانه او مستند",
+  stp1:"د قرارداد بیاکتنه", stp1p:"د شرایطو، نقشو او تخنیکي مشخصاتو مطالعه", stp2:"پلان او تجهیز", stp2p:"بشري ځواک، ماشینونه او مواد تنظیمول", stp3:"عملیات اجرا", stp3p:"د تصویب شوي پلان او تخنیکي میتودونو مطابق فعالیتونه", stp4:"څارنه او راپور ورکول", stp4p:"د پرمختګ تعقیب او فعالیتونو ثبت", stp5:"کیفیت کنټرول", stp5p:"د موادو کیفیت څیړنه او د نیمګړتیاوو حل", stp6:"سپارل او بشپړول", stp6p:"نیمګړتیاوې بشپړول، مستندسازي او نهایي سپارل",
   feat_tag:"ولې موږ؟", feat_h:"زموږ سره د کار مزیتونه",
-  ft1:"تضمین شوی کیفیت", ft1p:"په هر پړاو کې د کیفیت کنټرول", ft2:"پر وخت سپارل", ft2p:"د ټاکل شوي مهالوړاندې ژمنتیا", ft3:"تجربه لرونکی ټیم", ft3p:"متخصص او تجربه لرونکي انجنیران", ft4:"روښانه بیه", ft4p:"دقیق اټکل پرته له پټ لګښت",
+  ft1:"تضمین شوی کیفیت", ft1p:"د اجرا سره یوځای د کیفیت کنټرول", ft2:"رسمي جواز", ft2p:"D-03-869، د صنعت او سوداګرۍ وزارت", ft3:"مسلکي ټیم", ft3p:"۶ متخصص او تجربه لرونکي انجنیران", ft4:"بشپړ تجهیزات", ft4p:"۱۱ ډوله ساختماني ماشینونه",
   cta_h:"ستاسو پروژه پیل ته چمتو یاست؟", cta_p:"د وړیا کتنې او اټکل لپاره همدا اوس موږ ته زنګ ووهئ", cta_b:"واټساپ اړیکه",
   con_tag:"اړیکه", con_h:"زموږ سره اړیکه ونیسئ", con_p:"د مشورې او وړیا اټکل لپاره — موږ ستاسو په خدمت کې یو",
-  con_addr:"غور ولایت، افغانستان", con_wa:"واټساپ", con_hours:"شنبه تر پنجشنبې — ۸ ساعته تر ۵",
+  con_addr:"غور ولایت، د سره میاشت کوڅه، د سرې میاشتې دفتر څنګ", con_hours:"شنبه تر پنجشنبې — ۸ ساعته تر ۵",
   f_name:"بشپړ نوم", f_phone:"د تلیفون شمیره", f_msg:"د پروژې توضیحات", f_send:"پیغام واستوئ",
-  foot_about:"د غور د پوپلزی وروڼو ساختماني او سړک جوړونې شرکت — په غور او ټول افغانستان کې کیفیت، مهالوړاندې او د کارفرما باور ته ژمن.", foot_links:"چټکې لینکونه", foot_contact:"اړیکه", foot_copy:"© ۱۴۰۵ د غور د پوپلزی وروڼو ساختماني او سړک جوړونې شرکت — ټول حقوق محفوظ دي.", foot_design:"ډیزاین: شفقت الله انوري"
+  foot_about:"د غور د پوپلزی وروڼو ساختماني او سړک جوړونې شرکت — رسمي جواز D-03-869. په غور او ټول افغانستان کې کیفیت، مهالوړاندې او د کارفرما باور ته ژمن.", foot_links:"چټکې لینکونه", foot_info:"د شرکت معلومات", foot_contact:"اړیکه", est:"تاسیس ۱۳۹۰", con_addr_short:"غور ولایت",
+  foot_copy:"© ۱۴۰۵ د غور د پوپلزی وروڼو ساختماني او سړک جوړونې شرکت — ټول حقوق محفوظ دي.", foot_design:"ډیزاین: شفقت الله انوري"
 };
 
 const dicts = { en, ps };
